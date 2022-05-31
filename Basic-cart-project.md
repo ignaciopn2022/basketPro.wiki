@@ -1,4 +1,4 @@
-# Descrition
+# Description
 ### This proyect is a car of products.
 * Version 2 The User add product to de cart from the product list.
 * Version 3 The User must be logged.
