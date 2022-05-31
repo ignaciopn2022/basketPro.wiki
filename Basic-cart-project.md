@@ -2,7 +2,7 @@
 * The User must be logged.
 * The User add product to de cart from the product list.
 * The User can be see the cart and delete or add quantity product.
-### This proyect is a car of products.
+### This proyect is a BASKET of the products.
 * Version 0 Test the entities. Creating Objects an list objectes
 * Version 0.1 List product
 * Version 0.2 Add to cart
