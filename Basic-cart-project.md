@@ -15,7 +15,7 @@
 # Create basic project.
 *  Create Spring Boot projects an define domain.
 *  Create Class model.
-*  Define entities and bussines model relations: **USER 1-n BASKET n-m PRODUCTS**
+*  Define entities and bussines model relations: **USER 1-1 BASKET n-m PRODUCTS**
 *  Anotations.
 *  Create BBDD and ehecute with mode create in properties.
 *  Create controllers, Services ...
