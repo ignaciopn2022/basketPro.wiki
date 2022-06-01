@@ -8,7 +8,7 @@
 * Version 0.2 Add to cart
 * Version 0.8 Delete product to cart.
 * Version 0.9 Add/Sub product quantity.
-* Version 1.0 Suite de Test den entidades
+* Version 1.0 Suite de Test den entidades:
 > 	@Test
 > 	void createUsers() {
 > 	}
