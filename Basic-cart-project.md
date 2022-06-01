@@ -23,17 +23,14 @@
 
 > 	@Test
 > 	void createAddProductsToBasket(){
-
 > 	}
 
 > 	@Test
 > 	void createDeleteProductsToBasket(){
-
 > 	}
 
 > 	@Test
 > 	void createAddQuantityProductToBasket(){
-
 > 	}
 * Version 2 
 * Version 3 
