@@ -9,6 +9,33 @@
 * Version 0.8 Delete product to cart.
 * Version 0.9 Add/Sub product quantity.
 * Version 1.0 Test.
+>  Suite de test:
+> 	@Test
+> 	void createUsers() {
+> 	}
+
+> 	@Test
+> 	void createProducts() {
+> 	}
+
+> 	@Test
+> 	void createTax() {
+> 	}
+
+> 	@Test
+> 	void createAddProductsToBasket(){
+
+> 	}
+
+> 	@Test
+> 	void createDeleteProductsToBasket(){
+
+> 	}
+
+> 	@Test
+> 	void createAddQuantityProductToBasket(){
+
+> 	}
 * Version 2 
 * Version 3 
 * Version 4 
